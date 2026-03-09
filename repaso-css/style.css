@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkgrey;
+}
+.clearfix{
+    clear:both
+}
+#container {
+    
+    margin: 0px auto;
+    border: 1px solid darkblue;
+    /* BreakPoint para dispositivos de tamaño largo */
+    @media (width >= 64rem) {
+        width: 1000px;
+    }
+    @media (width >= 80rem) {
+        width: 1200px;
+    }
+}
+header{
+    background-color: skyblue;
+    height: 100px;
+    width: 100%;
+    text-align:center;
+    line-height: 100px;
+    color: white;
+    border-bottom: 2px solid black;
+}
+nav{
+    background-color: navy;
+    height: 50px;
+    border-bottom: 2px solid black;
+}
+nav ul li{
+    float:left;
+    list-style: none;
+    margin: 10px;
+    line-height: 30px;
+}
+nav a{
+    color: white;
+
+}
+#content{
+    
+    background-color: lightslategrey;
+    padding: 10px;
+    @media (width >= 64rem) {
+        float:left;
+        padding: 15px;
+        min-height: 350px;
+        width: calc(80% - 30px);
+    }
+
+
+}
+article{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+article:first-child{
+    padding-top: 10px;
+    border-top: 1px solid white;
+}
+article h2{
+    color: aquamarine;
+    font-size: 30px;
+}
+article p{
+    color:white;
+}
+aside{
+    background-color: royalblue;
+    min-height: 50px;
+    padding: 10px;
+    @media (width >= 64rem) {
+        float:left;
+        padding: 15px;
+        min-height: 350px;
+        width: calc(20% - 30px);
+    }
+    
+}
+aside h2{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align:center;
+    height: 40px;
+    line-height: 40px;
+
+}
